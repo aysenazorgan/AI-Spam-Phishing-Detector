@@ -1,0 +1,31 @@
+text,label
+"Can we meet tomorrow morning?",legitimate
+"Please review the attached report.",legitimate
+"Your appointment is confirmed.",legitimate
+"Thank you for your email.",legitimate
+"Here are the lecture notes.",legitimate
+"Let us discuss the project today.",legitimate
+"The meeting starts at ten.",legitimate
+"Happy birthday and best wishes!",legitimate
+"Your order has been delivered.",legitimate
+"Please send me the presentation.",legitimate
+"Win a free vacation today!",spam
+"Congratulations you won a prize!",spam
+"Exclusive offer for a limited time.",spam
+"Earn money quickly from home.",spam
+"Claim your free gift now.",spam
+"Get amazing discounts today.",spam
+"Subscribe now for special offers.",spam
+"You have won a free smartphone.",spam
+"Massive sale on selected products.",spam
+"Limited time promotional offer.",spam
+"Suspicious message requesting banking credentials.",phishing
+"Fake account verification request.",phishing
+"Unexpected request for your password.",phishing
+"Fraudulent payment confirmation message.",phishing
+"Suspicious request for credit card details.",phishing
+"Fake security alert requesting personal information.",phishing
+"Unauthorized request for a verification code.",phishing
+"Suspicious account recovery message.",phishing
+"Impersonation of a financial institution.",phishing
+"Deceptive login verification request.",phishing
